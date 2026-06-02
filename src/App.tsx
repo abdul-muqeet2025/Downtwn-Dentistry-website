@@ -21,6 +21,11 @@ import ExitIntentPopup from './components/ExitIntentPopup';
 import MobileBookingBar from './components/MobileBookingBar';
 import AdminPanel from './components/AdminPanel';
 
+// Local static images bundled via Vite
+import lobbyImage from './assets/images/lobby_16_9_1780388168857.png';
+import patientImage from './assets/images/patient_4_3_1780388213825.png';
+import drChouImage from './assets/images/dr_chou_1_1_1780388190029.png';
+
 export default function App() {
   const [currentPage, setCurrentPage] = useState('home');
   const [clinicConfig, setClinicConfig] = useState<ClinicConfig>(DEFAULT_CLINIC_CONFIG);
@@ -178,7 +183,7 @@ export default function App() {
                     <div className="relative z-10 text-center flex flex-col items-center">
                       <div className="w-72 sm:w-80 h-[460px] bg-slate-400 rounded-2xl shadow-2xl overflow-hidden border-[12px] border-white relative">
                         <img 
-                          src="/src/assets/images/lobby_16_9_1780388168857.png" 
+                          src={lobbyImage} 
                           alt="Downtown Dentistry Office" 
                           className="w-full h-full object-cover"
                           referrerPolicy="no-referrer"
@@ -330,7 +335,7 @@ export default function App() {
                       {/* Large decorative image box */}
                       <div className="sm:col-span-2 rounded-xl overflow-hidden relative border border-white/10 mt-2 bg-slate-800">
                         <img 
-                          src="/src/assets/images/patient_4_3_1780388213825.png" 
+                          src={patientImage} 
                           alt="Smiling patient cosmetic transformation" 
                           className="w-full h-auto object-cover max-h-[220px]"
                           referrerPolicy="no-referrer"
@@ -656,7 +661,7 @@ export default function App() {
                           <div className="rounded-xl overflow-hidden shadow-sm border border-slate-100 bg-white">
                             {/* Standard dental high quality aesthetics images */}
                             <img 
-                              src="/src/assets/images/patient_4_3_1780388213825.png" 
+                              src={patientImage} 
                               alt={`${srv.title} details`} 
                               className="w-full h-64 object-cover object-center"
                               referrerPolicy="no-referrer"
@@ -707,7 +712,7 @@ export default function App() {
                       {/* Ring wrap details */}
                       <div className="absolute inset-x-0 -inset-y-3 bg-gradient-to-tr from-[#38b2ac] to-indigo-500 rounded-xl rotate-2 blur-xs"></div>
                       <img 
-                        src="/src/assets/images/dr_chou_1_1_1780388190029.png" 
+                        src={drChouImage} 
                         alt="Dr. Jang Chou DDS, MS" 
                         className="relative w-48 h-48 md:w-64 md:h-64 object-cover rounded-xl border-4 border-[#1a365d]"
                         referrerPolicy="no-referrer"
@@ -812,7 +817,7 @@ export default function App() {
                       
                       <div className="flex gap-4 items-center">
                         <img 
-                          src="/src/assets/images/dr_chou_1_1_1780388190029.png" 
+                          src={drChouImage} 
                           alt="Dr. Jang Chou DDS, MS" 
                           className="w-16 h-16 rounded-2xl object-cover border-2 border-[#1a365d]/10 shrink-0"
                           referrerPolicy="no-referrer"
