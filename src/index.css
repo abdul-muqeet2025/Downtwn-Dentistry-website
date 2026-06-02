@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Open Sans", "Inter", system-ui, sans-serif;
+  --font-display: "Poppins", "Inter", system-ui, sans-serif;
+  
+  --color-brand-blue: #1a365d;
+  --color-brand-white: #ffffff;
+  --color-brand-teal: #38b2ac;
+  --color-brand-cyan: #14b8a6;
+}
+
+/* Base style adjustments */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+body {
+  font-family: var(--font-sans);
+}

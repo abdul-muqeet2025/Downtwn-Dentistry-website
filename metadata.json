@@ -1,0 +1,6 @@
+{
+  "name": "Downtown Dentistry",
+  "description": "Premium cosmetic, veneer, implant and restorative dentistry website design for Downtown Dentistry in San Antonio led by master prosthodontist Dr. Jang Chou DDS, MS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
